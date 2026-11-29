@@ -198,5 +198,5 @@ class WasscePayment(models.Model):
         if self.parent_email and self.parent_email.strip():
             return self.parent_email.strip()
         clean_ref = "".join(ch for ch in str(self.reference).lower() if ch.isalnum())
-        return f"wassce.{clean_ref}@njuascogh.org"
+        return f"wassce.{clean_ref}@njbshs.org"
 

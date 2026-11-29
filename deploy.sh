@@ -7,7 +7,7 @@ set -e
 # Configuration
 PROJECT_NAME="schsite"
 PROJECT_DIR="/home/bryt/sites/$PROJECT_NAME"
-DOMAIN="njuascogh.org" # Replace with actual domain
+DOMAIN="njbshs.org" # Replace with actual domain
 USER="bryt"           # Replace if using a different non-root user
 GUNICORN_WORKERS=3
 

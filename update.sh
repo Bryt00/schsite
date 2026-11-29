@@ -1,5 +1,5 @@
 #!/bin/bash
-# Zero-Downtime Soft Reload Script for NJUASCO (njuascogh.org)
+# Zero-Downtime Soft Reload Script for NJUASCO (njbshs.org)
 # Syncs code updates and gracefully reloads Gunicorn workers (SIGHUP) & Nginx
 # without dropping active connections.
 
@@ -10,7 +10,7 @@ USER="bryt"
 VPS_IP="62.84.187.51"
 SSH_PORT="22"
 PROJECT_DIR="/home/$USER/sites/$PROJECT_NAME"
-DOMAIN="njuascogh.org"
+DOMAIN="njbshs.org"
 
 # ==============================================================================
 # PHASE 1: Run from local machine -> sync changes & trigger remote soft reload

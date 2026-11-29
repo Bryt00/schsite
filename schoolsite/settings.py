@@ -37,7 +37,14 @@ SECRET_KEY = env('SECRET_KEY')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = env.bool('DEBUG')
 
-ALLOWED_HOSTS = ["127.0.0.1", "localhost", "njuascogh.org", "www.njuascogh.org"]
+ALLOWED_HOSTS = [
+    "127.0.0.1",
+    "localhost",
+    "njbshs.org",
+    "www.njbshs.org",
+    "njuascogh.org",
+    "www.njuascogh.org",
+]
 
 
 # Application definition
@@ -242,11 +249,17 @@ USE_TZ = True
 CSRF_TRUSTED_ORIGINS = [
     'http://127.0.0.1',
     'http://localhost',
+    'https://njbshs.org',
+    'https://www.njbshs.org',
+    'http://njbshs.org',
+    'http://www.njbshs.org',
     'https://njuascogh.org',
     'https://www.njuascogh.org',
     'http://njuascogh.org',
     'http://www.njuascogh.org',
 ]
+
+SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 
 
 # Static files (CSS, JavaScript, Images)
