@@ -83,7 +83,7 @@
                             <a class="dropdown-item" href="{% url 'wassce_registration' %}">WASSCE REGISTRATION FEE</a>
                         </div>
                     </div>
-                    <a class="nav-item nav-link text-nowrap {% if request.resolver_match.url_name == 'wassce_registration' or request.resolver_match.url_name == 'wassce_portal' or request.resolver_match.url_name == 'wassce_checkout' %}active{% endif %}" href="{% url 'wassce_registration' %}">WASSCE REGISTRATION FEE</a>
+                    {# <a class="nav-item nav-link text-nowrap {% if request.resolver_match.url_name == 'wassce_registration' or request.resolver_match.url_name == 'wassce_portal' or request.resolver_match.url_name == 'wassce_checkout' %}active{% endif %}" href="{% url 'wassce_registration' %}">WASSCE REGISTRATION FEE</a> #}
                     <a class="nav-item nav-link {% if request.resolver_match.url_name == 'contact' %}active{% endif %}" href="{% url 'contact' %}">Contact</a>
                     <a href="{% url 'cause_list' %}" class="btn btn-primary ms-lg-3 d-none d-lg-block">Donate</a>
                 </div>
